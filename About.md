@@ -1,2 +1,0 @@
-FluctuatingShop is a Minecraft plugin aimed to provide a better experience for the user and the server. With it's plug and play concept and easy 
-to configure shops, FluctuatingShop is the best FREE shop plugin available. FluctuatingShop while acting like a normal configurable shop plugin, comes with it's own unique feature known as the DailyShop. The DailyShop has a set number of items and prices for each day (depending on delay.. Default 1 day). The DailyShop gets a set number of random items from the possible list of items in the "dailyshop.yml" configuration file.
