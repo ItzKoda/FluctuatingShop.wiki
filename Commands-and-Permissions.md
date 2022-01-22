@@ -13,10 +13,10 @@ The base permission for most plugins is just the name of the plugin "fluctuating
 
 **Permission:** fluctuatingshop.info
 
-### **/FluctuatingShop rotate**
-**Description:** Rotates the current prices and items for the dailyshop
+### **/FluctuatingShop reload**
+**Description:** Reloads FluctuatingShop plugin, including preloaded shops
 
-**Permission:** fluctuatingshop.rotate
+**Permission:** fluctuatingshop.reload
 
 ### **/Shop**
 **Description:** Opens the shop menu
